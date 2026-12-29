@@ -28,7 +28,7 @@ Or omit the argument and let it read the environment:
 | Setting   | Env var           | Default                   |
 |-----------|-------------------|---------------------------|
 | API key   | `MODIVA_API_KEY`  | —                         |
-| Base URL  | `MODIVA_BASE_URL` | `https://api.modiva.ai`   |
+| Base URL  | `MODIVA_BASE_URL` | `https://modiva.ai/api/sdk`   |
 
 ```php
 $modiva = new Client(); // reads MODIVA_API_KEY / MODIVA_BASE_URL

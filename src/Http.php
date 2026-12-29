@@ -55,7 +55,7 @@ final class Http
         }
         $this->apiKey = $apiKey;
 
-        $base = $options['baseUrl'] ?? (getenv('MODIVA_BASE_URL') ?: null) ?? 'https://api.modiva.ai';
+        $base = $options['baseUrl'] ?? (getenv('MODIVA_BASE_URL') ?: null) ?? 'https://modiva.ai/api/sdk';
         $this->baseUrl = rtrim((string) $base, '/') . '/api/v1';
 
         $this->timeout = (float) ($options['timeout'] ?? 30.0);
